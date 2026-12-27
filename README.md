@@ -2,9 +2,11 @@
 
 Modular Express.js + MongoDB REST API powering **Bechedaw.com**, featuring BetterAuth (MongoDB adapter + JWT/JWKS plugin), strict RBAC middleware, Stripe server-side payment verification, Cloudinary media uploads, MongoDB Aggregation Analytics, and the Google Gemini AI Shopping Assistant.
 
-## Live URL
+## Live URL & Repositories
 - **Production API:** https://bechedaw-mart-api.vercel.app
 - **Production Frontend:** https://bechedaw-mart.vercel.app
+- **Server Repository:** https://github.com/tharimakeya-dev/bechedaw_server
+- **Client Repository:** https://github.com/tharimakeya-dev/bechedaw_client
 
 ## Architecture & Modules (`src/modules/`)
 - `users` — Profile management, wishlist, admin user search/ban/promote, admin seller inspection & suspension.
